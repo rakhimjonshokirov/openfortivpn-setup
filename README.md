@@ -1,6 +1,6 @@
-# Hamkor VPN (openfortivpn)
+# openfortivpn
 
-Scripts and aliases for connecting to the Hamkor Bank VPN using [openfortivpn](https://github.com/adrienverge/openfortivpn).
+Scripts and aliases for connecting to a VPN using [openfortivpn](https://github.com/adrienverge/openfortivpn).
 
 ## Prerequisites
 
@@ -18,20 +18,20 @@ sudo dnf install openfortivpn
 ## Setup (one time per machine)
 
 ```bash
-git clone <this-repo> ~/projects/hamkor-vpn
-cd ~/projects/hamkor-vpn
+git clone <this-repo> ~/projects/forti-vpn
+cd ~/projects/forti-vpn
 chmod +x setup.sh
 ./setup.sh
 ```
 
-The script creates `~/.openfortivpn/hamkor.conf` (mode 600) with your credentials. That file is gitignored and must never be committed.
+The script creates `~/.openfortivpn/forti.conf` (mode 600) with your credentials. That file is gitignored and must never be committed.
 
 ## Shell aliases
 
 Add to your `~/.bashrc`, `~/.zshrc`, or both:
 
 ```bash
-source ~/projects/hamkor-vpn/aliases.sh
+source ~/projects/forti-vpn/aliases.sh
 ```
 
 Then reload your shell:
@@ -51,6 +51,6 @@ source ~/.bashrc   # or source ~/.zshrc
 
 ## Security notes
 
-- `~/.openfortivpn/hamkor.conf` contains your plaintext password — keep it at mode 600 (the setup script does this automatically).
+- `~/.openfortivpn/forti.conf` contains your plaintext password — keep it at mode 600 (the setup script does this automatically).
 - `.gitignore` blocks `*.conf` so credentials are never accidentally committed.
 - Each team member runs `setup.sh` with their own credentials; nothing personal is stored in this repo.

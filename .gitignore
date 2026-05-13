@@ -1,4 +1,4 @@
 # Never commit real credentials
-hamkor.conf
+forti.conf
 *.conf
 !*.conf.template

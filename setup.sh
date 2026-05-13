@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# One-time setup: creates ~/.openfortivpn/hamkor.conf from the template.
+# One-time setup: creates ~/.openfortivpn/forti.conf from the template.
 # Run once per machine; never commit the generated file.
 
 set -euo pipefail
 
 CONF_DIR="$HOME/.openfortivpn"
-CONF_FILE="$CONF_DIR/hamkor.conf"
-TEMPLATE="$(dirname "$0")/hamkor.conf.template"
+CONF_FILE="$CONF_DIR/forti.conf"
+TEMPLATE="$(dirname "$0")/forti.conf.template"
 
 if [[ -f "$CONF_FILE" ]]; then
   read -rp "Config already exists at $CONF_FILE. Overwrite? [y/N] " ans
