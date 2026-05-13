@@ -1,0 +1,4 @@
+# Never commit real credentials
+hamkor.conf
+*.conf
+!*.conf.template

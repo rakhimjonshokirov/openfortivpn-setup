@@ -1,0 +1,7 @@
+host = YOUR_VPN_HOST
+port = YOUR_VPN_PORT
+username = YOUR_USERNAME
+password = YOUR_PASSWORD
+trusted-cert = YOUR_TRUSTED_CERT_FINGERPRINT
+set-dns = 0
+pppd-use-peerdns = 0
